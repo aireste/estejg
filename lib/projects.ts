@@ -151,13 +151,13 @@ export const projects: Project[] = [
     name: "Sift",
     tagline: "From a one-line request to a verified list of decision-makers.",
     summary:
-      "A tool that turns a plain request, like owner-run home-service companies near Nashville, into a list of owners with an email that has been checked. Every paid step stops for a person's yes, and it can only create drafts, never send. Built to do one job: zero to a verified list.",
+      "A tool that turns a plain request, like owner-run home-service companies near Nashville, into a list of owners with an email that has been checked. Every paid step stops for a person's yes, and it can only create drafts, never send. Built to do one job: zero to a verified list, then learn from what comes back.",
     year: "2026",
     status: "Local tool",
     featured: true,
     role: "Solo — design + engineering",
     stack: ["Python (stdlib)", "SQLite", "Vanilla JS", "Outscraper", "Apollo", "ZeroBounce", "Instantly"],
-    ai: ["A person at every gate", "Spend caps", "Agentic coding", "Draft-only by design"],
+    ai: ["A person at every gate", "Spend caps", "Feedback loop", "Agentic coding", "Draft-only by design"],
     preview: {
       kind: "image",
       src: "/work/sift.jpg",
@@ -180,7 +180,8 @@ export const projects: Project[] = [
           "Sift finds businesses on Google Maps, drops the ones that don't fit (chains, wrong city, wrong size), looks up the owner or the right decision-maker, checks every email, and saves the verified ones to an unsent draft in the email tool.",
           "A person stays in charge. Every step that costs money stops and shows the exact count and cost before anything is spent. There is a spend cap. It can only create drafts and has no way to send or switch anything on. Leads it is unsure about are flagged, with the reason in plain words.",
           "Real runs so far, with client names withheld: 239 home-service businesses searched, 38 owners with a verified email, $1.42 in data costs. In a different run, 171 professional-services companies searched and 40 decision-makers verified for $1.27.",
-          "Where it stands: it has built verified lists for a few local businesses. The outreach those lists feed has only just started, so there are no replies or meetings to report yet.",
+          "Since late November it also closes the loop. Every lead is tagged with what a run is testing (the contact's role, the industry, the company size). Replies are read back from the email tool and labeled: interested, not now, wrong person, not interested, remove, or an out-of-office. I mark which replies become real meetings, and the Results page shows what came back by contact type and cost. A person uses that to shape the next list. Nothing changes on its own.",
+          "Where it stands: it has built verified lists for a few local businesses, and the outreach those lists feed is early. There are a handful of replies and no accepted meetings yet, so I treat the results as a signal, not proof.",
         ],
       },
       architecture: {
@@ -203,7 +204,7 @@ export const projects: Project[] = [
         },
         {
           name: "Draft-only by design",
-          body: "The part that loads leads into the email tool has no way to send, pause or switch on a campaign. A test fails if that code ever appears.",
+          body: "The part that loads leads into the email tool has no way to send, pause or switch on a campaign. A test fails if that code ever appears. The only other thing it can write is adding people who asked to be removed to the block list, and only after I confirm the exact count.",
         },
         {
           name: "Say what it can't do",
@@ -222,6 +223,10 @@ export const projects: Project[] = [
         {
           what: "My first site reader treated page headings as people.",
           lesson: "It returned names like 'Top Software Developers.' I caught it by reading the list before paying, then rebuilt the reader to need a real name and a short job title together, with tests for the bad cases.",
+        },
+        {
+          what: "Nine of 23 leads were outside the size range I asked for.",
+          lesson: "The free size check at the start let too many through. A real headcount lookup, run only on the companies I approve, showed it, and now the run lists every company outside the range before anything is sent.",
         },
         {
           what: "A 20-minute search looked stuck.",
