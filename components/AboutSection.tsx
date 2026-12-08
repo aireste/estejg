@@ -41,12 +41,11 @@ export default function AboutSection() {
             </p>
 
             <p className="text-[rgba(246,244,238,0.6)] text-base md:text-lg leading-relaxed">
-              In my day job I build agents in Glean and work with HubSpot&apos;s
-              AI. One rebuilds vendor documents in our house style, taking a
-              task from 10 to 20 minutes by hand to 2 to 5. Another, still in
-              testing, gathers industry news, end-of-life dates and public
-              competitor activity into daily briefs with a next step for each
-              item. Every item is dated and sourced.
+              By day I build agents in Glean and work with HubSpot&apos;s AI,
+              putting agentic AI to work for marketing and sales. On my own
+              time I build Sift, a lead engine that goes from a plain request
+              to a verified list. Different tools, same idea: give AI real
+              work, keep a person in charge, and measure what it returns.
             </p>
 
             <p className="text-[rgba(246,244,238,0.6)] text-base md:text-lg leading-relaxed">
