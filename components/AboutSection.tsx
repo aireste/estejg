@@ -41,6 +41,15 @@ export default function AboutSection() {
             </p>
 
             <p className="text-[rgba(246,244,238,0.6)] text-base md:text-lg leading-relaxed">
+              In my day job I build agents in Glean and work with HubSpot&apos;s
+              AI. One rebuilds vendor documents in our house style, taking a
+              task from 10 to 20 minutes by hand to 2 to 5. Another, still in
+              testing, gathers industry news, end-of-life dates and public
+              competitor activity into daily briefs with a next step for each
+              item. Every item is dated and sourced.
+            </p>
+
+            <p className="text-[rgba(246,244,238,0.6)] text-base md:text-lg leading-relaxed">
               I&apos;ve always had ideas. One person can now ship what used to
               take a team, so I ship them.
             </p>
