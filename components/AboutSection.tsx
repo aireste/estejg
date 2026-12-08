@@ -43,9 +43,10 @@ export default function AboutSection() {
             <p className="text-[rgba(246,244,238,0.6)] text-base md:text-lg leading-relaxed">
               By day I build agents in Glean and work with HubSpot&apos;s AI,
               putting agentic AI to work for marketing and sales. On my own
-              time I build Sift, a lead engine that goes from a plain request
-              to a verified list. Different tools, same idea: give AI real
-              work, keep a person in charge, and measure what it returns.
+              time I run SPCTR, an AI implementation studio, where I&apos;m
+              building an agentic lead generation engine. Different tools,
+              same idea: give AI real work, keep a person in charge, and
+              measure what it returns.
             </p>
 
             <p className="text-[rgba(246,244,238,0.6)] text-base md:text-lg leading-relaxed">
